@@ -1,6 +1,11 @@
 {
- "v": "17.7",
+ "v": "17.8",
  "notes": [
+  {
+   "v": "17.8",
+   "date": "11 Dec 2026",
+   "note": "Find driver now knows which days of the week each driver works: a Saturday job puts drivers who work most Saturdays higher and those who usually rest on Saturdays lower. Open jobs taken and being near the pickup (jobs within 2 hours) also count. The Route Planner shows each driver's top projects and trip counts."
+  },
   {
    "v": "17.7",
    "date": "11 Dec 2026",
