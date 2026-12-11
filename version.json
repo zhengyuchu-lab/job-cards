@@ -1,6 +1,11 @@
 {
- "v": "17.9",
+ "v": "18.0",
  "notes": [
+  {
+   "v": "18.0",
+   "date": "11 Dec 2026",
+   "note": "Rescue driver keeps your rescue trips for the whole team until someone presses Driver found, fills in from a trip ID, a job card or Lens, and shows them as open jobs; there is also Rescue this trip on a driver's trips, a driver search, LyloBot as a pop-up you can move, and the left column tucks away on the Route Planner. Job Cards: hidden cancelled cards no longer count in the filter numbers. NEW FIRESTORE RULE (rescues): paste firestore.rules into Firebase first."
+  },
   {
    "v": "17.9",
    "date": "11 Dec 2026",
