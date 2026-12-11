@@ -1,6 +1,11 @@
 {
- "v": "17.8",
+ "v": "17.9",
  "notes": [
+  {
+   "v": "17.9",
+   "date": "11 Dec 2026",
+   "note": "New in the Route Planner: Rescue driver. When a driver drops a job or an urgent job comes in, type the time, the car, the project and the pickup and drop-off, and see who can get there in time, best first, with WhatsApp typed in."
+  },
   {
    "v": "17.8",
    "date": "11 Dec 2026",
