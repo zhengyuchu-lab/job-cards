@@ -1,6 +1,11 @@
 {
- "v": "18.1",
+ "v": "18.2",
  "notes": [
+  {
+   "v": "18.2",
+   "date": "11 Dec 2026",
+   "note": "LyloBot no longer gives up when Google's AI breaks off halfway through a reply: it asks again for the whole answer. It also skips an AI model Google has retired."
+  },
   {
    "v": "18.1",
    "date": "11 Dec 2026",
