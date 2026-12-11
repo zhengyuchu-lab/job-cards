@@ -1,6 +1,11 @@
 {
- "v": "18.0",
+ "v": "18.1",
  "notes": [
+  {
+   "v": "18.1",
+   "date": "11 Dec 2026",
+   "note": "Route Planner: the left column has a simple Hide this column button (the Menu tab on the left brings it back), and the LyloBot button now sits beside Today / Tomorrow: it shows when LyloBot is thinking and catches your eye when it has new picks to read."
+  },
   {
    "v": "18.0",
    "date": "11 Dec 2026",
