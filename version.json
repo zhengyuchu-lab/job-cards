@@ -1,0 +1,25 @@
+{
+ "v": "17.7",
+ "notes": [
+  {
+   "v": "17.7",
+   "date": "11 Dec 2026",
+   "note": "Lighter on the database and quicker to open: the site keeps a copy of what you've seen on your computer (wiped when you sign out), and each part of the site only follows its own data. A bar like this one now tells you when a new version is ready. Payout is no longer updated: it keeps its last data, marked not for use."
+  },
+  {
+   "v": "17.6",
+   "date": "11 Dec 2026",
+   "note": "Route Planner: open jobs are always blue, even once planned into a day. In Find a driver for a job, Open their day takes you to that driver's day to check the pick; Add to their plan takes you there by itself, and a Back button returns to the job."
+  },
+  {
+   "v": "17.5",
+   "date": "11 Dec 2026",
+   "note": "Route Planner: the Map button now shows a clean map (land, sea and area names, no roads) and the route lines are thicker, so the driver's day stands out."
+  },
+  {
+   "v": "17.4",
+   "date": "10 Dec 2026",
+   "note": "Route Planner: each driver shows the team's notes and the sun / moon sign for day or night drivers. Click a note to change it, or the pencil to add one."
+  }
+ ]
+}
