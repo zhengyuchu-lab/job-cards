@@ -1,6 +1,11 @@
 {
- "v": "18.2",
+ "v": "18.4",
  "notes": [
+  {
+   "v": "18.4",
+   "date": "14 Dec 2026",
+   "note": "The Route Planner map zooms in and out. Rescue driver starts with one clear step: paste the Trip No. or the whole trip page and everything fills in. With no project typed in, each driver shows the two projects they drive most."
+  },
   {
    "v": "18.2",
    "date": "11 Dec 2026",
