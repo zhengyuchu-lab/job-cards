@@ -1,6 +1,11 @@
 {
- "v": "18.7",
+ "v": "18.8",
  "notes": [
+  {
+   "v": "18.8",
+   "date": "14 Dec 2026",
+   "note": "Route Planner has a cleaner layout: one thin bar at the top, the page fits the screen, the driver's name and the map's buttons sit on the map, the plain map is light in light mode, and the driver rows are shorter (their buttons show when you point at a driver)."
+  },
   {
    "v": "18.7",
    "date": "14 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "17.6",
    "date": "11 Dec 2026",
    "note": "Route Planner: open jobs are always blue, even once planned into a day. In Find a driver for a job, Open their day takes you to that driver's day to check the pick; Add to their plan takes you there by itself, and a Back button returns to the job."
-  },
-  {
-   "v": "17.5",
-   "date": "11 Dec 2026",
-   "note": "Route Planner: the Map button now shows a clean map (land, sea and area names, no roads) and the route lines are thicker, so the driver's day stands out."
   }
  ]
 }
