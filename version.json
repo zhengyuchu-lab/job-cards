@@ -1,6 +1,11 @@
 {
- "v": "18.8",
+ "v": "18.9",
  "notes": [
+  {
+   "v": "18.9",
+   "date": "14 Dec 2026",
+   "note": "Route Planner is back to the v18.7 layout (the map beside the recommended drivers)."
+  },
   {
    "v": "18.8",
    "date": "14 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "17.7",
    "date": "11 Dec 2026",
    "note": "Lighter on the database and quicker to open: the site keeps a copy of what you've seen on your computer (wiped when you sign out), and each part of the site only follows its own data. A bar like this one now tells you when a new version is ready. Payout is no longer updated: it keeps its last data, marked not for use."
-  },
-  {
-   "v": "17.6",
-   "date": "11 Dec 2026",
-   "note": "Route Planner: open jobs are always blue, even once planned into a day. In Find a driver for a job, Open their day takes you to that driver's day to check the pick; Add to their plan takes you there by itself, and a Back button returns to the job."
   }
  ]
 }
