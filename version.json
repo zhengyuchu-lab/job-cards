@@ -1,6 +1,11 @@
 {
- "v": "18.5",
+ "v": "18.6",
  "notes": [
+  {
+   "v": "18.6",
+   "date": "14 Dec 2026",
+   "note": "Rescue driver puts drivers who are on the road first, nearest to the pickup first, using live car positions, and LyloBot now thinks as a rescue. Find driver no longer has the \"check a time yourself\" box: use Rescue driver instead."
+  },
   {
    "v": "18.5",
    "date": "14 Dec 2026",
