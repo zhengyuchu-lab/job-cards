@@ -1,6 +1,11 @@
 {
- "v": "18.4",
+ "v": "18.5",
  "notes": [
+  {
+   "v": "18.5",
+   "date": "14 Dec 2026",
+   "note": "Route Planner: the arrow handle at the middle of the left column's edge hides and brings back the column. While it is hidden, the planner fills the whole screen."
+  },
   {
    "v": "18.4",
    "date": "14 Dec 2026",
