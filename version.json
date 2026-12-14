@@ -1,6 +1,11 @@
 {
- "v": "18.6",
+ "v": "18.7",
  "notes": [
+  {
+   "v": "18.7",
+   "date": "14 Dec 2026",
+   "note": "Route Planner: in Find a driver and Rescue driver the map sits beside the recommended drivers on a wide screen (and stays in view while you scroll the list), or above them on a smaller screen."
+  },
   {
    "v": "18.6",
    "date": "14 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "17.5",
    "date": "11 Dec 2026",
    "note": "Route Planner: the Map button now shows a clean map (land, sea and area names, no roads) and the route lines are thicker, so the driver's day stands out."
-  },
-  {
-   "v": "17.4",
-   "date": "10 Dec 2026",
-   "note": "Route Planner: each driver shows the team's notes and the sun / moon sign for day or night drivers. Click a note to change it, or the pencil to add one."
   }
  ]
 }
