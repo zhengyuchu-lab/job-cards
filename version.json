@@ -1,6 +1,11 @@
 {
- "v": "19.3",
+ "v": "19.4",
  "notes": [
+  {
+   "v": "19.4",
+   "date": "15 Dec 2026",
+   "note": "Christmas present: point at the present under the tree and its lid lifts; click it for a short scene into the box that ends with the note. It opens any time."
+  },
   {
    "v": "19.3",
    "date": "15 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.2",
    "date": "11 Dec 2026",
    "note": "LyloBot no longer gives up when Google's AI breaks off halfway through a reply: it asks again for the whole answer. It also skips an AI model Google has retired."
-  },
-  {
-   "v": "18.1",
-   "date": "11 Dec 2026",
-   "note": "Route Planner: the left column has a simple Hide this column button (the Menu tab on the left brings it back), and the LyloBot button now sits beside Today / Tomorrow: it shows when LyloBot is thinking and catches your eye when it has new picks to read."
   }
  ]
 }
