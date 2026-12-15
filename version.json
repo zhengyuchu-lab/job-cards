@@ -1,6 +1,11 @@
 {
- "v": "19.2",
+ "v": "19.3",
  "notes": [
+  {
+   "v": "19.3",
+   "date": "15 Dec 2026",
+   "note": "Christmas mode, redone: switching it on flies you through a cottage window onto the board. A tree beside the date lights one bulb for each job you page, Santa's sleigh carries each paged job to it, and when the whole day is paged the star lights and the present opens."
+  },
   {
    "v": "19.2",
    "date": "15 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.1",
    "date": "11 Dec 2026",
    "note": "Route Planner: the left column has a simple Hide this column button (the Menu tab on the left brings it back), and the LyloBot button now sits beside Today / Tomorrow: it shows when LyloBot is thinking and catches your eye when it has new picks to read."
-  },
-  {
-   "v": "18.0",
-   "date": "11 Dec 2026",
-   "note": "Rescue driver keeps your rescue trips for the whole team until someone presses Driver found, fills in from a trip ID, a job card or Lens, and shows them as open jobs; there is also Rescue this trip on a driver's trips, a driver search, LyloBot as a pop-up you can move, and the left column tucks away on the Route Planner. Job Cards: hidden cancelled cards no longer count in the filter numbers. NEW FIRESTORE RULE (rescues): paste firestore.rules into Firebase first."
   }
  ]
 }
