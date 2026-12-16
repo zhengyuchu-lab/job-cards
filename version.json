@@ -1,6 +1,11 @@
 {
- "v": "19.5",
+ "v": "19.6",
  "notes": [
+  {
+   "v": "19.6",
+   "date": "16 Dec 2026",
+   "note": "Route Planner: each driver's schedule now sits under their own card, from their first pickup to their last drop-off; point at it for the hours and each trip's details. The map gets the space it freed. The Learn walk-through moves on by itself and lights up the button to press."
+  },
   {
    "v": "19.5",
    "date": "16 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.5",
    "date": "14 Dec 2026",
    "note": "Route Planner: the arrow handle at the middle of the left column's edge hides and brings back the column. While it is hidden, the planner fills the whole screen."
-  },
-  {
-   "v": "18.4",
-   "date": "14 Dec 2026",
-   "note": "The Route Planner map zooms in and out. Rescue driver starts with one clear step: paste the Trip No. or the whole trip page and everything fills in. With no project typed in, each driver shows the two projects they drive most."
   }
  ]
 }
