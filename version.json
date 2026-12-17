@@ -1,6 +1,11 @@
 {
- "v": "19.7",
+ "v": "19.8",
  "notes": [
+  {
+   "v": "19.8",
+   "date": "17 Dec 2026",
+   "note": "Find a driver for a job: a driver is no longer suggested for a job that would give them a long day (over 12 hours with no 6-hour break, the night before counted); they go last, marked Long day. Drivers who would wait hours for their own day come after drivers free that day, night jobs show night drivers first, and LyloBot only picks from drivers the job really suits."
+  },
   {
    "v": "19.7",
    "date": "17 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.7",
    "date": "14 Dec 2026",
    "note": "Route Planner: in Find a driver and Rescue driver the map sits beside the recommended drivers on a wide screen (and stays in view while you scroll the list), or above them on a smaller screen."
-  },
-  {
-   "v": "18.6",
-   "date": "14 Dec 2026",
-   "note": "Rescue driver puts drivers who are on the road first, nearest to the pickup first, using live car positions, and LyloBot now thinks as a rescue. Find driver no longer has the \"check a time yourself\" box: use Rescue driver instead."
   }
  ]
 }
