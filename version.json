@@ -1,6 +1,11 @@
 {
- "v": "19.6",
+ "v": "19.7",
  "notes": [
+  {
+   "v": "19.7",
+   "date": "17 Dec 2026",
+   "note": "Route Planner: Find driver on a job card now opens Find a driver for a job on that job, with a new Learned list (a trial) beside today's list and the reasons for each driver. Each driver shows their mobile with Copy, WhatsApp opens the desktop app, drivers with a long wait are kept (lower down), and each schedule shows the whole day."
+  },
   {
    "v": "19.6",
    "date": "16 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.6",
    "date": "14 Dec 2026",
    "note": "Rescue driver puts drivers who are on the road first, nearest to the pickup first, using live car positions, and LyloBot now thinks as a rescue. Find driver no longer has the \"check a time yourself\" box: use Rescue driver instead."
-  },
-  {
-   "v": "18.5",
-   "date": "14 Dec 2026",
-   "note": "Route Planner: the arrow handle at the middle of the left column's edge hides and brings back the column. While it is hidden, the planner fills the whole screen."
   }
  ]
 }
