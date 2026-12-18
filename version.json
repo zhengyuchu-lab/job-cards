@@ -1,6 +1,11 @@
 {
- "v": "20.4",
+ "v": "20.5",
  "notes": [
+  {
+   "v": "20.5",
+   "date": "18 Dec 2026",
+   "note": "Route Planner: How this list was made. Under the Learned list in Find a driver for a job, a link shows each learned driver's factors (what pushed them up or down), what the site did with them, and their day before, that day and day after, with Copy for Claude. For Maybank, Klook, Panda, MFA CTS and Belmont jobs, today, tomorrow and next week."
+  },
   {
    "v": "20.4",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.4",
    "date": "15 Dec 2026",
    "note": "Christmas present: point at the present under the tree and its lid lifts; click it for a short scene into the box that ends with the note. It opens any time."
-  },
-  {
-   "v": "19.3",
-   "date": "15 Dec 2026",
-   "note": "Christmas mode, redone: switching it on flies you through a cottage window onto the board. A tree beside the date lights one bulb for each job you page, Santa's sleigh carries each paged job to it, and when the whole day is paged the star lights and the present opens."
   }
  ]
 }
