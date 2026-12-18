@@ -1,6 +1,11 @@
 {
- "v": "20.5",
+ "v": "21.0",
  "notes": [
+  {
+   "v": "21.0",
+   "date": "18 Dec 2026",
+   "note": "Find a driver for a job: one list, Recommended drivers, made by our driver-picking rules (9 hours of sleep, a 12-hour working day, working lately, then the job joining onto their work and points). Each driver shows their biggest factors; How this list was made shows every factor's points for the top 10. LyloBot reads this list. The Learned list is gone."
+  },
   {
    "v": "20.5",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.5",
    "date": "16 Dec 2026",
    "note": "Route Planner: map labels no longer cover the routes; Find a driver for a job shows the job card (with Copy) and each driver's day around the job, zooming in when you point at it; and a new Learn button walks you through it on practice data or gives one page to read."
-  },
-  {
-   "v": "19.4",
-   "date": "15 Dec 2026",
-   "note": "Christmas present: point at the present under the tree and its lid lifts; click it for a short scene into the box that ends with the note. It opens any time."
   }
  ]
 }
