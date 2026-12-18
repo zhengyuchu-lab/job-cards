@@ -1,6 +1,11 @@
 {
- "v": "19.8",
+ "v": "19.9",
  "notes": [
+  {
+   "v": "19.9",
+   "date": "18 Dec 2026",
+   "note": "Find a driver for a job: a new Check the lists link tests every open job of the day: the top 5 of today's list, LyloBot's saved picks and the Learned list. It reports long days, long waits, night jobs for day drivers, usual rest days, drivers who haven't worked in a month and out-of-date LyloBot answers, with Copy."
+  },
   {
    "v": "19.8",
    "date": "17 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.8",
    "date": "14 Dec 2026",
    "note": "Route Planner has a cleaner layout: one thin bar at the top, the page fits the screen, the driver's name and the map's buttons sit on the map, the plain map is light in light mode, and the driver rows are shorter (their buttons show when you point at a driver)."
-  },
-  {
-   "v": "18.7",
-   "date": "14 Dec 2026",
-   "note": "Route Planner: in Find a driver and Rescue driver the map sits beside the recommended drivers on a wide screen (and stays in view while you scroll the list), or above them on a smaller screen."
   }
  ]
 }
