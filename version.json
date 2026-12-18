@@ -1,6 +1,11 @@
 {
- "v": "20.3",
+ "v": "20.4",
  "notes": [
+  {
+   "v": "20.4",
+   "date": "18 Dec 2026",
+   "note": "Route Planner: Driver profiles. A new button beside Learn shows each driver who took 10 or more open jobs in the last 30 days: where they start their day, usual days and hours, projects, trip types, recent work, jobs taken and dropped, and why the Learned list picks them. In Find a driver for a job, a Profile button on their row opens it."
+  },
   {
    "v": "20.3",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.3",
    "date": "15 Dec 2026",
    "note": "Christmas mode, redone: switching it on flies you through a cottage window onto the board. A tree beside the date lights one bulb for each job you page, Santa's sleigh carries each paged job to it, and when the whole day is paged the star lights and the present opens."
-  },
-  {
-   "v": "19.2",
-   "date": "15 Dec 2026",
-   "note": "Christmas mode for Job Cards (1 Dec to 6 Jan): press the bauble next to the dark/light switch for a snowy village with Santa, lights and snow. Open the present under the big tree for a note. It is off unless you switch it on, and only for you."
   }
  ]
 }
