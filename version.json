@@ -1,6 +1,11 @@
 {
- "v": "19.9",
+ "v": "20.0",
  "notes": [
+  {
+   "v": "20.0",
+   "date": "18 Dec 2026",
+   "note": "Learned list fixed: it now finds every driver it names (before, most were missing, so the Learned view and LyloBot's learned information were mostly empty). Check the lists no longer says 'no work' for a driver who has trips that day."
+  },
   {
    "v": "19.9",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "18.9",
    "date": "14 Dec 2026",
    "note": "Route Planner is back to the v18.7 layout (the map beside the recommended drivers)."
-  },
-  {
-   "v": "18.8",
-   "date": "14 Dec 2026",
-   "note": "Route Planner has a cleaner layout: one thin bar at the top, the page fits the screen, the driver's name and the map's buttons sit on the map, the plain map is light in light mode, and the driver rows are shorter (their buttons show when you point at a driver)."
   }
  ]
 }
