@@ -1,6 +1,11 @@
 {
- "v": "20.2",
+ "v": "20.3",
  "notes": [
+  {
+   "v": "20.3",
+   "date": "18 Dec 2026",
+   "note": "Find a driver for a job: every open job now gets a Learned list, not only the soonest ones, and the page downloads only the day you are looking at. If a job has no list, it says why. Needs the new uploader zip (push v3.16)."
+  },
   {
    "v": "20.2",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.2",
    "date": "15 Dec 2026",
    "note": "Christmas mode for Job Cards (1 Dec to 6 Jan): press the bauble next to the dark/light switch for a snowy village with Santa, lights and snow. Open the present under the big tree for a note. It is off unless you switch it on, and only for you."
-  },
-  {
-   "v": "19.1",
-   "date": "14 Dec 2026",
-   "note": "Go-and-return job cards can be split into two cards (Split under the Go trip, or with the card's buttons) and joined again with Combine back; everyone sees it. Each half has only its own trip in its text, counts as its own job in Find a driver and the Route Planner, and goes by itself when the portal shows it taken."
   }
  ]
 }
