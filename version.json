@@ -1,6 +1,11 @@
 {
- "v": "20.0",
+ "v": "20.1",
  "notes": [
+  {
+   "v": "20.1",
+   "date": "18 Dec 2026",
+   "note": "Find a driver for a job: the Learned list now leaves out drivers who clash or can't get there in time, puts long days last and Day drivers after others on night jobs; LyloBot is only offered drivers who can get there. The tab is now called Optimise driver's day, and rescue jobs are marked in the job list."
+  },
   {
    "v": "20.0",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.0",
    "date": "14 Dec 2026",
    "note": "Route Planner: in Find a driver and Rescue driver the day timeline now sits right under the map."
-  },
-  {
-   "v": "18.9",
-   "date": "14 Dec 2026",
-   "note": "Route Planner is back to the v18.7 layout (the map beside the recommended drivers)."
   }
  ]
 }
