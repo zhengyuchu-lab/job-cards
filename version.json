@@ -1,6 +1,11 @@
 {
- "v": "20.1",
+ "v": "20.2",
  "notes": [
+  {
+   "v": "20.2",
+   "date": "18 Dec 2026",
+   "note": "Find a driver for a job: the Learned list is now the main list, with up to 20 drivers, and LyloBot picks from it. When a job has no Learned list, it says why and shows today's list. MBS shifts now say base fleet, per trip or disposal; per-trip drivers can take open jobs during their shift. Needs the new uploader zip (push v3.15) for 20 drivers and the reasons."
+  },
   {
    "v": "20.1",
    "date": "18 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.1",
    "date": "14 Dec 2026",
    "note": "Go-and-return job cards can be split into two cards (Split under the Go trip, or with the card's buttons) and joined again with Combine back; everyone sees it. Each half has only its own trip in its text, counts as its own job in Find a driver and the Route Planner, and goes by itself when the portal shows it taken."
-  },
-  {
-   "v": "19.0",
-   "date": "14 Dec 2026",
-   "note": "Route Planner: in Find a driver and Rescue driver the day timeline now sits right under the map."
   }
  ]
 }
