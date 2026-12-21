@@ -1,6 +1,11 @@
 {
- "v": "21.1",
+ "v": "21.2",
  "notes": [
+  {
+   "v": "21.2",
+   "date": "21 Dec 2026",
+   "note": "Recommended drivers: a driver with no 9-hour break is taken off if the job falls in their sleep (a break of 5 hours or more), e.g. a 05:20 job after a trip ending at 23:29. A job in a short gap between their trips only puts them lower."
+  },
   {
    "v": "21.1",
    "date": "21 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.7",
    "date": "17 Dec 2026",
    "note": "Route Planner: Find driver on a job card now opens Find a driver for a job on that job, with a new Learned list (a trial) beside today's list and the reasons for each driver. Each driver shows their mobile with Copy, WhatsApp opens the desktop app, drivers with a long wait are kept (lower down), and each schedule shows the whole day."
-  },
-  {
-   "v": "19.6",
-   "date": "16 Dec 2026",
-   "note": "Route Planner: each driver's schedule now sits under their own card, from their first pickup to their last drop-off; point at it for the hours and each trip's details. The map gets the space it freed. The Learn walk-through moves on by itself and lights up the button to press."
   }
  ]
 }
