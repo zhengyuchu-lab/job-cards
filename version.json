@@ -1,6 +1,11 @@
 {
- "v": "21.2",
+ "v": "21.3",
  "notes": [
+  {
+   "v": "21.3",
+   "date": "21 Dec 2026",
+   "note": "Find a driver for a job: on jobs from midnight to 5am, a short Night regulars list above Recommended drivers shows the drivers who already work 1am to 5am, those who take open jobs first, with four small bars for their trips at 1, 2, 3 and 4am."
+  },
   {
    "v": "21.2",
    "date": "21 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.8",
    "date": "17 Dec 2026",
    "note": "Find a driver for a job: a driver is no longer suggested for a job that would give them a long day (over 12 hours with no 6-hour break, the night before counted); they go last, marked Long day. Drivers who would wait hours for their own day come after drivers free that day, night jobs show night drivers first, and LyloBot only picks from drivers the job really suits."
-  },
-  {
-   "v": "19.7",
-   "date": "17 Dec 2026",
-   "note": "Route Planner: Find driver on a job card now opens Find a driver for a job on that job, with a new Learned list (a trial) beside today's list and the reasons for each driver. Each driver shows their mobile with Copy, WhatsApp opens the desktop app, drivers with a long wait are kept (lower down), and each schedule shows the whole day."
   }
  ]
 }
