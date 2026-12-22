@@ -1,6 +1,11 @@
 {
- "v": "21.6",
+ "v": "21.7",
  "notes": [
+  {
+   "v": "21.7",
+   "date": "22 Dec 2026",
+   "note": "Car colours: set each car's colour once for the whole team, from the driver's car line in Find a driver for a job or their profile. Ask LyloBot for only black cars and the black cars come first, then the cars with no colour set yet, marked. LyloBot now sits above the map."
+  },
   {
    "v": "21.6",
    "date": "22 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.2",
    "date": "18 Dec 2026",
    "note": "Find a driver for a job: the Learned list is now the main list, with up to 20 drivers, and LyloBot picks from it. When a job has no Learned list, it says why and shows today's list. MBS shifts now say base fleet, per trip or disposal; per-trip drivers can take open jobs during their shift. Needs the new uploader zip (push v3.15) for 20 drivers and the reasons."
-  },
-  {
-   "v": "20.1",
-   "date": "18 Dec 2026",
-   "note": "Find a driver for a job: the Learned list now leaves out drivers who clash or can't get there in time, puts long days last and Day drivers after others on night jobs; LyloBot is only offered drivers who can get there. The tab is now called Optimise driver's day, and rescue jobs are marked in the job list."
   }
  ]
 }
