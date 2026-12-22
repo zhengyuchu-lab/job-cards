@@ -1,6 +1,11 @@
 {
- "v": "21.4",
+ "v": "21.5",
  "notes": [
+  {
+   "v": "21.5",
+   "date": "22 Dec 2026",
+   "note": "Find a driver for a job: Ask LyloBot. Type what you need in your own words (only drivers who took a 2am open job; drivers with 5+ trips on this project first; the flight is delayed 1 hour; needs a 7-seater) and the list changes to match, for your search only. New Rulebook button: the driver-picking rules as numbers and switches anyone can change, your team's own rules, and every change with Undo."
+  },
   {
    "v": "21.4",
    "date": "22 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.0",
    "date": "18 Dec 2026",
    "note": "Learned list fixed: it now finds every driver it names (before, most were missing, so the Learned view and LyloBot's learned information were mostly empty). Check the lists no longer says 'no work' for a driver who has trips that day."
-  },
-  {
-   "v": "19.9",
-   "date": "18 Dec 2026",
-   "note": "Find a driver for a job: a new Check the lists link tests every open job of the day: the top 5 of today's list, LyloBot's saved picks and the Learned list. It reports long days, long waits, night jobs for day drivers, usual rest days, drivers who haven't worked in a month and out-of-date LyloBot answers, with Copy."
   }
  ]
 }
