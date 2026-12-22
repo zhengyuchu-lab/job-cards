@@ -1,6 +1,11 @@
 {
- "v": "21.3",
+ "v": "21.4",
  "notes": [
+  {
+   "v": "21.4",
+   "date": "22 Dec 2026",
+   "note": "LYLO Payout and the old Find driver page are removed. Pin a driver to a project from their row in Find a driver for a job. Night regulars starts closed; click its line to open it. Driver profiles now include drivers who took 5 or more open jobs in 30 days (from next Monday)."
+  },
   {
    "v": "21.3",
    "date": "21 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "19.9",
    "date": "18 Dec 2026",
    "note": "Find a driver for a job: a new Check the lists link tests every open job of the day: the top 5 of today's list, LyloBot's saved picks and the Learned list. It reports long days, long waits, night jobs for day drivers, usual rest days, drivers who haven't worked in a month and out-of-date LyloBot answers, with Copy."
-  },
-  {
-   "v": "19.8",
-   "date": "17 Dec 2026",
-   "note": "Find a driver for a job: a driver is no longer suggested for a job that would give them a long day (over 12 hours with no 6-hour break, the night before counted); they go last, marked Long day. Drivers who would wait hours for their own day come after drivers free that day, night jobs show night drivers first, and LyloBot only picks from drivers the job really suits."
   }
  ]
 }
