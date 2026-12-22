@@ -1,6 +1,11 @@
 {
- "v": "21.5",
+ "v": "21.6",
  "notes": [
+  {
+   "v": "21.6",
+   "date": "22 Dec 2026",
+   "note": "LyloBot is now one black and white panel above the drivers; the pop-up is gone. Rescue driver: paste the trip in the big space (Ctrl+V works anywhere on the page) and see the rescue so far, with the time left and both places on a map."
+  },
   {
    "v": "21.5",
    "date": "22 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.1",
    "date": "18 Dec 2026",
    "note": "Find a driver for a job: the Learned list now leaves out drivers who clash or can't get there in time, puts long days last and Day drivers after others on night jobs; LyloBot is only offered drivers who can get there. The tab is now called Optimise driver's day, and rescue jobs are marked in the job list."
-  },
-  {
-   "v": "20.0",
-   "date": "18 Dec 2026",
-   "note": "Learned list fixed: it now finds every driver it names (before, most were missing, so the Learned view and LyloBot's learned information were mostly empty). Check the lists no longer says 'no work' for a driver who has trips that day."
   }
  ]
 }
