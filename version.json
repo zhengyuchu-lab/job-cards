@@ -1,6 +1,11 @@
 {
- "v": "22.0",
+ "v": "23.0",
  "notes": [
+  {
+   "v": "23.0",
+   "date": "23 Dec 2026",
+   "note": "Find a driver for a job shows what you need to choose, all on one page: each driver's car, their trips that day, the hours they usually drive, and how many times they have done the project. The driver you pick opens beside the list with the map, their number and WhatsApp. Rescue driver is simpler: paste the Trip No., or write the time, places, car and project, check the trip, then press Rescue now. Change the trip takes you back."
+  },
   {
    "v": "22.0",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.0",
    "date": "18 Dec 2026",
    "note": "Find a driver for a job: one list, Recommended drivers, made by our driver-picking rules (9 hours of sleep, a 12-hour working day, working lately, then the job joining onto their work and points). Each driver shows their biggest factors; How this list was made shows every factor's points for the top 10. LyloBot reads this list. The Learned list is gone."
-  },
-  {
-   "v": "20.5",
-   "date": "18 Dec 2026",
-   "note": "Route Planner: How this list was made. Under the Learned list in Find a driver for a job, a link shows each learned driver's factors (what pushed them up or down), what the site did with them, and their day before, that day and day after, with Copy for Claude. For Maybank, Klook, Panda, MFA CTS and Belmont jobs, today, tomorrow and next week."
   }
  ]
 }
