@@ -1,6 +1,11 @@
 {
- "v": "23.0",
+ "v": "23.1",
  "notes": [
+  {
+   "v": "23.1",
+   "date": "23 Dec 2026",
+   "note": "Find a driver for a job is calmer: each driver shows their trips and usual hours on one bar, one sentence on why they fit, and their points. Click a driver for the buttons (WhatsApp, Add to plan, their day, schedule, profile, pin, note); click again to hide them. Rescue driver has a small box for the Trip No., or five short lines to type when there isn't one. A pinned driver who can do the job now always comes first."
+  },
   {
    "v": "23.0",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.1",
    "date": "21 Dec 2026",
    "note": "Recommended drivers: a working day now ends only after a 9-hour break. A driver already working over 12 hours without one is placed lower, and is taken off if the job would cut their only rest. Worked lately now counts their trips on the schedule, the job joining onto their work goes first only for a wait of 1 hour or less, and Copy for Claude is now Copy as text."
-  },
-  {
-   "v": "21.0",
-   "date": "18 Dec 2026",
-   "note": "Find a driver for a job: one list, Recommended drivers, made by our driver-picking rules (9 hours of sleep, a 12-hour working day, working lately, then the job joining onto their work and points). Each driver shows their biggest factors; How this list was made shows every factor's points for the top 10. LyloBot reads this list. The Learned list is gone."
   }
  ]
 }
