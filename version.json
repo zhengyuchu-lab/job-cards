@@ -1,6 +1,11 @@
 {
- "v": "21.8",
+ "v": "21.9",
  "notes": [
+  {
+   "v": "21.9",
+   "date": "23 Dec 2026",
+   "note": "Car colours now come from the portal, for nearly every car, so nobody has to set them by hand. If one is wrong, pick the right colour on the driver's car line and it stays that way for everyone."
+  },
   {
    "v": "21.8",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.4",
    "date": "18 Dec 2026",
    "note": "Route Planner: Driver profiles. A new button beside Learn shows each driver who took 10 or more open jobs in the last 30 days: where they start their day, usual days and hours, projects, trip types, recent work, jobs taken and dropped, and why the Learned list picks them. In Find a driver for a job, a Profile button on their row opens it."
-  },
-  {
-   "v": "20.3",
-   "date": "18 Dec 2026",
-   "note": "Find a driver for a job: every open job now gets a Learned list, not only the soonest ones, and the page downloads only the day you are looking at. If a job has no list, it says why. Needs the new uploader zip (push v3.16)."
   }
  ]
 }
