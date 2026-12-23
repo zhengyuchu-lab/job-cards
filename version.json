@@ -1,6 +1,11 @@
 {
- "v": "21.9",
+ "v": "22.0",
  "notes": [
+  {
+   "v": "22.0",
+   "date": "23 Dec 2026",
+   "note": "Find a driver for a job and Rescue driver have a new, calmer design: one job at a time in large type, drivers on the left, a big map on the right. The other open jobs slide in from the \"open jobs\" button, and the arrows go to the job before or after. LyloBot opens as one rounded panel with suggestions to press."
+  },
   {
    "v": "21.9",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.5",
    "date": "18 Dec 2026",
    "note": "Route Planner: How this list was made. Under the Learned list in Find a driver for a job, a link shows each learned driver's factors (what pushed them up or down), what the site did with them, and their day before, that day and day after, with Copy for Claude. For Maybank, Klook, Panda, MFA CTS and Belmont jobs, today, tomorrow and next week."
-  },
-  {
-   "v": "20.4",
-   "date": "18 Dec 2026",
-   "note": "Route Planner: Driver profiles. A new button beside Learn shows each driver who took 10 or more open jobs in the last 30 days: where they start their day, usual days and hours, projects, trip types, recent work, jobs taken and dropped, and why the Learned list picks them. In Find a driver for a job, a Profile button on their row opens it."
   }
  ]
 }
