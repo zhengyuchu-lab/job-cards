@@ -1,6 +1,11 @@
 {
- "v": "23.2",
+ "v": "23.3",
  "notes": [
+  {
+   "v": "23.3",
+   "date": "23 Dec 2026",
+   "note": "Rest the mouse on the purple of a driver's bar to see the hours they usually drive. The number of trips they have done on this project is highlighted in each driver's sentence. Every map in Route Planner now lists what each route colour is: point at a line to light that route, click it to go there. In a short window the card of an open trip is no longer cut off."
+  },
   {
    "v": "23.2",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.3",
    "date": "21 Dec 2026",
    "note": "Find a driver for a job: on jobs from midnight to 5am, a short Night regulars list above Recommended drivers shows the drivers who already work 1am to 5am, those who take open jobs first, with four small bars for their trips at 1, 2, 3 and 4am."
-  },
-  {
-   "v": "21.2",
-   "date": "21 Dec 2026",
-   "note": "Recommended drivers: a driver with no 9-hour break is taken off if the job falls in their sleep (a break of 5 hours or more), e.g. a 05:20 job after a trip ending at 23:29. A job in a short gap between their trips only puts them lower."
   }
  ]
 }
