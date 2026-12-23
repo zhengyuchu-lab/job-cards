@@ -1,6 +1,11 @@
 {
- "v": "21.7",
+ "v": "21.8",
  "notes": [
+  {
+   "v": "21.8",
+   "date": "23 Dec 2026",
+   "note": "Find a driver for a job and Rescue driver now fit on one screen: open jobs, map and drivers side by side, and only the lists scroll. LyloBot is one black line above the drivers; click it to ask, or press its picks to see how it decided. Click a driver to open their details. LyloBot answers requests again, and can now filter by MBS per trip, Lylo's own or freelance, Certis group, meet-and-greet trips, dropped jobs and contract. If it can't filter by something yet, it says so and keeps it on the Rulebook's wish list."
+  },
   {
    "v": "21.7",
    "date": "22 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "20.3",
    "date": "18 Dec 2026",
    "note": "Find a driver for a job: every open job now gets a Learned list, not only the soonest ones, and the page downloads only the day you are looking at. If a job has no list, it says why. Needs the new uploader zip (push v3.16)."
-  },
-  {
-   "v": "20.2",
-   "date": "18 Dec 2026",
-   "note": "Find a driver for a job: the Learned list is now the main list, with up to 20 drivers, and LyloBot picks from it. When a job has no Learned list, it says why and shows today's list. MBS shifts now say base fleet, per trip or disposal; per-trip drivers can take open jobs during their shift. Needs the new uploader zip (push v3.15) for 20 drivers and the reasons."
   }
  ]
 }
