@@ -1,6 +1,11 @@
 {
- "v": "23.1",
+ "v": "23.2",
  "notes": [
+  {
+   "v": "23.2",
+   "date": "23 Dec 2026",
+   "note": "What you ask LyloBot for now comes first, whoever it would pick itself. Ask for white Alphards first and the drivers who match both are on top, then those who match one. Only leaves out pinned drivers too, and Clear brings the job's normal list back. Red, gold and brown cars say their own colour instead of Other."
+  },
   {
    "v": "23.1",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.2",
    "date": "21 Dec 2026",
    "note": "Recommended drivers: a driver with no 9-hour break is taken off if the job falls in their sleep (a break of 5 hours or more), e.g. a 05:20 job after a trip ending at 23:29. A job in a short gap between their trips only puts them lower."
-  },
-  {
-   "v": "21.1",
-   "date": "21 Dec 2026",
-   "note": "Recommended drivers: a working day now ends only after a 9-hour break. A driver already working over 12 hours without one is placed lower, and is taken off if the job would cut their only rest. Worked lately now counts their trips on the schedule, the job joining onto their work goes first only for a wait of 1 hour or less, and Copy for Claude is now Copy as text."
   }
  ]
 }
