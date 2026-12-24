@@ -1,6 +1,11 @@
 {
- "v": "23.3",
+ "v": "24.0",
  "notes": [
+  {
+   "v": "24.0",
+   "date": "24 Dec 2026",
+   "note": "Christmas mode is new, on the Job Cards page from 1 December to 6 January. Press the red bauble at the top right: a short film plays (any key skips it), then the whole page becomes a Christmas desk. Nine small secrets are hidden on it, and the car key on the desk starts a game: drive Santa around Singapore and deliver the presents before sunrise. The speaker button turns the sound off, and the red bauble brings the normal page back."
+  },
   {
    "v": "23.3",
    "date": "23 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.4",
    "date": "22 Dec 2026",
    "note": "LYLO Payout and the old Find driver page are removed. Pin a driver to a project from their row in Find a driver for a job. Night regulars starts closed; click its line to open it. Driver profiles now include drivers who took 5 or more open jobs in 30 days (from next Monday)."
-  },
-  {
-   "v": "21.3",
-   "date": "21 Dec 2026",
-   "note": "Find a driver for a job: on jobs from midnight to 5am, a short Night regulars list above Recommended drivers shows the drivers who already work 1am to 5am, those who take open jobs first, with four small bars for their trips at 1, 2, 3 and 4am."
   }
  ]
 }
