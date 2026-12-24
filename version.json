@@ -1,6 +1,11 @@
 {
- "v": "24.0",
+ "v": "24.1",
  "notes": [
+  {
+   "v": "24.1",
+   "date": "24 Dec 2026",
+   "note": "A small fix in Christmas mode: the email envelope no longer jumps up by itself a moment after the page opens."
+  },
   {
    "v": "24.0",
    "date": "24 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.5",
    "date": "22 Dec 2026",
    "note": "Find a driver for a job: Ask LyloBot. Type what you need in your own words (only drivers who took a 2am open job; drivers with 5+ trips on this project first; the flight is delayed 1 hour; needs a 7-seater) and the list changes to match, for your search only. New Rulebook button: the driver-picking rules as numbers and switches anyone can change, your team's own rules, and every change with Undo."
-  },
-  {
-   "v": "21.4",
-   "date": "22 Dec 2026",
-   "note": "LYLO Payout and the old Find driver page are removed. Pin a driver to a project from their row in Find a driver for a job. Night regulars starts closed; click its line to open it. Driver profiles now include drivers who took 5 or more open jobs in 30 days (from next Monday)."
   }
  ]
 }
