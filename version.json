@@ -1,6 +1,11 @@
 {
- "v": "24.1",
+ "v": "24.2",
  "notes": [
+  {
+   "v": "24.2",
+   "date": "24 Dec 2026",
+   "note": "Ask for a 7-seater premium and you get the Noah and Serena drivers, for a rescue and in every driver search too; add on the road now if you like. Click in LyloBot's box to see which cars are under each type. A rescue has its own job card to copy, and its WhatsApp message carries it. On a driver's bar the open job always lies on top, and resting on the purple shows just the time."
+  },
   {
    "v": "24.1",
    "date": "24 Dec 2026",
@@ -55,11 +60,6 @@
    "v": "21.6",
    "date": "22 Dec 2026",
    "note": "LyloBot is now one black and white panel above the drivers; the pop-up is gone. Rescue driver: paste the trip in the big space (Ctrl+V works anywhere on the page) and see the rescue so far, with the time left and both places on a map."
-  },
-  {
-   "v": "21.5",
-   "date": "22 Dec 2026",
-   "note": "Find a driver for a job: Ask LyloBot. Type what you need in your own words (only drivers who took a 2am open job; drivers with 5+ trips on this project first; the flight is delayed 1 hour; needs a 7-seater) and the list changes to match, for your search only. New Rulebook button: the driver-picking rules as numbers and switches anyone can change, your team's own rules, and every change with Undo."
   }
  ]
 }
